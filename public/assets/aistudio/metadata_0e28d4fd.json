@@ -1,0 +1,6 @@
+{
+  "name": "MessFlow",
+  "description": "Multi-tenant Mess Management SaaS platform for Indian mess owners to manage students, subscriptions, UPI/cash payments, dues, renewals, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
